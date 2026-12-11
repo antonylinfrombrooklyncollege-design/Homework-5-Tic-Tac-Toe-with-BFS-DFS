@@ -1,1 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Tic-Tac-Toe + BFS/DFS</title>
+  </head>
+  <body>
+    <h1>Tic-Tac-Toe</h1>
 
+    <div class="status" id="status">Press Start to play</div>
+
+    <table class="board" id="board">
+      <tr>
+        <td class="00" data-row="0" data-col="0"></td>
+        <td class="01" data-row="0" data-col="1"></td>
+        <td class="02" data-row="0" data-col="2"></td>
+      </tr>
+      <tr>
+        <td class="10" data-row="1" data-col="0"></td>
+        <td class="11" data-row="1" data-col="1"></td>
+        <td class="12" data-row="1" data-col="2"></td>
+      </tr>
+      <tr>
+        <td class="20" data-row="2" data-col="0"></td>
+        <td class="21" data-row="2" data-col="1"></td>
+        <td class="22" data-row="2" data-col="2"></td>
+      </tr>
+    </table>
+
+    <div class="controls">
+      <button class="strbtn" id="startBtn">Start</button>
+      <button id="restartBtn">Restart</button>
+    </div>
+
+    <div class="search-controls">
+      <button id="runBfsBtn" disabled>Run BFS</button>
+      <button id="runDfsBtn" disabled>Run DFS</button>
+    </div>
+
+    <div class="feature-controls">
+      <button id="undoBtn" disabled>Undo</button>
+      <button id="hintBtn" disabled>Hint</button>
+      <label>
+        <input type="checkbox" id="aiToggle" />
+        Computer opponent (play as O)
+      </label>
+    </div>
+
+    <div class="scoreboard" id="scoreboard">
+      <span>X: <strong id="scoreX">0</strong></span>
+      <span>O: <strong id="scoreO">0</strong></span>
+      <span>Draws: <strong id="scoreDraw">0</strong></span>
+    </div>
+
+    <div class="search-result" id="searchResult"></div>
+
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
